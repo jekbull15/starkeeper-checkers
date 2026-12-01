@@ -12,7 +12,7 @@ engine is one Python file, `main.py`, standard library only, no model calls.
 - Full rules move generation (OpenSpiel dialect): men step and jump diagonally
   forward only, kings one square in any diagonal, captures compulsory and a jump
   sequence must be completed, crowning ends the move.
-- Iterative-deepening alpha-beta under a fixed **9,000-node budget** — never a
+- Iterative-deepening alpha-beta under a fixed **12,000-node budget** — never a
   clock, so a replayed trial makes the same moves byte for byte.
 - Transposition table, capture-first ordering by victim value, crowning bonus,
   and capture extensions so a search never stops in the middle of a tactic.
