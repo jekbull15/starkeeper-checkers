@@ -59,7 +59,7 @@ def ev(b):
  if mb+mw<=10 and s:s+=(mb-mw)*(10-mb-mw)*3
  return s
 def evs(b,s):return ev(b)if s=="b"else-ev(b)
-CAP=9000
+CAP=12000
 nd=[0];tt={}
 def neg(b,s,d,a,be,ply,ext):
  nd[0]+=1
